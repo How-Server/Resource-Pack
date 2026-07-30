@@ -720,6 +720,13 @@
                     "type": "model",
                     "model": "vip/how_banana"
                 }
+            },
+            {
+                "threshold": 1337068,
+                "model": {
+                    "type": "model",
+                    "model": "vip/how_fan"
+                }
             }
         ]
     }
