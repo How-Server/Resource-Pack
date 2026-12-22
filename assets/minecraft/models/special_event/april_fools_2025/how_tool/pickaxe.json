@@ -1,6 +1,5 @@
 {
 	"credit": "Made with Blockbench",
-	"parent": "minecraft:netherite_sword",
 	"textures": {
 		"1": "item/special_event/april_fools_2025/how_tool/sword",
 		"2": "item/special_event/april_fools_2025/how_tool/e",

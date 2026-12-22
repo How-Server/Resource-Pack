@@ -1,6 +1,5 @@
 {
 	"credit": "Made with Blockbench",
-	"parent": "minecraft:horn",
 	"ambientocclusion": false,
 	"textures": {
 		"2": "item/horns/texture",
