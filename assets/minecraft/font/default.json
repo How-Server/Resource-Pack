@@ -64,7 +64,7 @@
 		},
 		{
 			"type": "bitmap",
-			"file": "minecraft:how_banner/survival.png",
+			"file": "minecraft:how_banner/snow_banner.png",
 			"height": 32,
 			"ascent": 32,
 			"chars": [
